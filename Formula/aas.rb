@@ -1,26 +1,26 @@
 class Aas < Formula
   desc "Agent Account Switcher: multi-account switcher for LLM coding agents"
   homepage "https://github.com/Open330/aas"
-  version "0.2.8"
+  version "0.2.9"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/Open330/aas/releases/download/v#{version}/aas-aarch64-apple-darwin.tar.gz"
-      sha256 "ac45dc25aff4341a1e0ed88f0559bdcc23cbef8c38727fe4a23580ed778c5bfc"
+      sha256 "bb61d22e04605248281b9670720b734b013e40b8399d6df0740ccca47568fc62"
     else
       url "https://github.com/Open330/aas/releases/download/v#{version}/aas-x86_64-apple-darwin.tar.gz"
-      sha256 "06898a4f26a8f5fd943858bed285984b3814a178110766f436e67f8c242e5a7a"
+      sha256 "5c17f99cff222fe5c0123cb4214a93f0596f06eaa5dc1fe90602ff48295348be"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/Open330/aas/releases/download/v#{version}/aas-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "12c23dfd7bd93a37c923c9d5fac3f5a1408dc361725e0ca462972b5304da9378"
+      sha256 "74531bfe60034e931dd3df358986af2c0505a06b64ae87cf7ba3258980433a0b"
     else
       url "https://github.com/Open330/aas/releases/download/v#{version}/aas-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "06de685e3bba72008803b7348b53db0bd1a2216fb60486cc8c0dfcb4b55e86b1"
+      sha256 "b589b8aa03b253a9fdb7aa27376e542a47860a29aa177ded73d371dd63501344"
     end
   end
 

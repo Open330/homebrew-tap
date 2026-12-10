@@ -1,6 +1,6 @@
 cask "tend-app" do
-  version "0.10.74"
-  sha256 "fbddb57f8b68cc79ad6e37e3275deecc3c6e423ae4d35ffbd819ee29b636e6d9"
+  version "0.10.75"
+  sha256 "6f5dc5fbdac52be46c9f6127f9c695649f7e25119abcc93b4e6763a791da133e"
 
   url "https://github.com/Open330/tend/releases/download/v#{version}/Tend-#{version}.dmg"
   name "Tend"

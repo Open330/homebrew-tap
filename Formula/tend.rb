@@ -1,26 +1,26 @@
 class Tend < Formula
   desc "Agent CLI observability and orchestration layer for terminal multiplexers"
   homepage "https://github.com/Open330/tend"
-  version "0.10.78"
+  version "0.10.79"
   license "MIT OR Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/Open330/tend/releases/download/v#{version}/tend-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "bedc0f078950b1dfec703eb93f2c69941c6a0a733be64882382d94622583a3a9"
+      sha256 "199b1b4e65fbd6fcc421938877ad3e1bcfebe92ec22f5387dd48990ea6395b08"
     else
       url "https://github.com/Open330/tend/releases/download/v#{version}/tend-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "5fbe2ccb6497c58c333249c737db3276520c73a43511d360cfae2c0127ffef40"
+      sha256 "e616e39e1c0eaecc73ba39fb4c149bde1d4766a3196a5e20fc7de01cbacfbfdb"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/Open330/tend/releases/download/v#{version}/tend-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b46dad2dcb198872d1c00b88a100d96a08ed5935d6c00343a37b50bb2aabe4e0"
+      sha256 "9bc8a1d87c50d2df822b5ae6f99aaf40799813699f83be56e03a74bac405b07a"
     else
       url "https://github.com/Open330/tend/releases/download/v#{version}/tend-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "84cf331bf669ccb1faf85c1394e25737dc3aff9b33e06e7f8ce15e655c31cf75"
+      sha256 "c5f9e0f7a35caaf3a7bf62a26ffa164d339c91067f3952838d4b386ee648b468"
     end
   end
 

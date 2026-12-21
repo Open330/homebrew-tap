@@ -4,8 +4,8 @@ class BarshelfCli < Formula
   # The version is spelled out in the URL rather than interpolated from a
   # `version` stanza: that is what `brew bump-formula-pr` substitutes into, and
   # sync-upstream.yml relies on it.
-  url "https://github.com/Open330/barshelf/releases/download/v0.7.48/barshelf-cli-0.7.48-arm64.tar.gz"
-  sha256 "595b00f60afd0d5402bc2b89e544af6eea942167c992c73df479090ff910d091"
+  url "https://github.com/Open330/barshelf/releases/download/v0.7.49/barshelf-cli-0.7.49-arm64.tar.gz"
+  sha256 "c6a653ca4f7882682f25e1304ea176a2dccd4c5ff6cbc5cfd57d9d54857ebdcc"
   license "MIT"
 
   # Follow GitHub's "latest" release, which excludes pre-releases. Without

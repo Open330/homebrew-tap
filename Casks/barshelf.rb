@@ -1,6 +1,6 @@
 cask "barshelf" do
-  version "0.7.56"
-  sha256 "3c7ae8143ea20c326750f3981c61b92157c934a8433f8485dfc0fda6c918b6ba"
+  version "0.7.57"
+  sha256 "a59f2b8c8db8596dd0f5e7fb0de886dd6bc0594665e57a7ce81129088ee245b4"
 
   url "https://github.com/Open330/barshelf/releases/download/v#{version}/BarShelf-#{version}-arm64.zip"
   name "BarShelf"
